@@ -1,0 +1,43 @@
+@font-face{
+	font-family: "nums";
+	src: url("nums.woff2") format("woff2");
+	font-weight: normal;
+	font-style: normal;
+}
+*{
+	margin: 0;
+	padding: 0;
+	font-family: "nums", monospace;
+	image-rendering: pixelated;
+	user-select: none;
+}
+body{
+	height: 100vh;
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #000;
+}
+#area{
+	position: relative;
+	background-color: #0f0;
+}
+.px{
+	height: 32px;
+	width: 32px;
+	position: absolute;
+}
+#snake, #tail{
+	background-color: #f0f;
+}
+#apple{
+	background-color: #f00;
+}
+#score{
+	position: absolute;
+	font-size: 20px;
+	letter-spacing: 4px;
+	padding: 4px;
+	color: #f00;
+}
